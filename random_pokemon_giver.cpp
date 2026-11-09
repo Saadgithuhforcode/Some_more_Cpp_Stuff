@@ -10,23 +10,23 @@ int main(){
     switch(randnum){
 
         case 1:
-        std::cout << "You get a Charizard ex!\n";
+        std::cout << "You got a Mega Charizard!\n";
         break;
 
         case 2:
-        std::cout << "You get Charizard!\n";
+        std::cout << "You got Charizard!\n";
         break;
 
         case 3:
-        std::cout << "You get a Pichuu!\n";
+        std::cout << "You got a Pikachu!\n";
         break;
 
         case 4:
-        std::cout << "You get a Gengar!\n";
+        std::cout << "You got a Gengar!\n";
         break;
 
         case 5:
-        std::cout << "You get a Mewtwo!\n";
+        std::cout << "You got a Mewtwo!\n";
         break;
     }
     return 0;
