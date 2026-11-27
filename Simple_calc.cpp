@@ -5,17 +5,17 @@ int main() {
     char op;
     double num1 , num2, res;
 
+    std::cout << "You will have to enter 2 numbers. " << std::endl;
+
+    std::cout << "Enter first number: " << std::endl;
+    std::cin >> num1;
+    
     std::cout << "Enter an operator (+ - * /): " << std::endl;
     std::cin >> op;
     if(op != '+' && op != '-' && op != '*' && op != '/'){
         std::cout << "Invalid operator. Please enter a valid operator." << std::endl;
         return 1;
     }
-
-    std::cout << "You will have to enter 2 numbers. " << std::endl;
-
-    std::cout << "Enter first number: " << std::endl;
-    std::cin >> num1;
 
     std::cout << "Enter second number: " << std::endl;
     std::cin >> num2;
